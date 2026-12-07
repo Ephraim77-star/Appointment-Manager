@@ -1,0 +1,13 @@
+Main features (core, v1)
+
+Add appointment — title, person/party, location, date & time, notes, category/tag
+Edit / delete / cancel appointment
+Reminder settings per appointment — how far ahead (15 min, 1 hr, 1 day, custom), option for multiple reminders on one appointment
+Notifications — local system notification when reminder time hits
+Status tracking — upcoming / completed / missed / cancelled
+Today / This Week view — quick dashboard of what's coming up
+Full calendar/list view — browse all appointments by date
+Missed-reminder catch-up — on app open, surface anything that fired while the app/PC was off
+Offline-first local storage — everything works with zero connectivity
+
+That maps directly to your Appointment struct fields (title, person, location, dateTime, notes, category, status) plus the separate reminders table rows linked by appointment_id.
