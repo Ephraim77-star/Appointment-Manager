@@ -26,8 +26,8 @@ The project demonstrates the use of modern C++ and Qt in developing practical de
 | C++ | Core application logic |
 | Qt | Desktop application framework |
 | Qt Widgets / QML | User interface |
-| SQLite | Local data persistence (if implemented) |
-| CMake | Build configuration (if used) |
+| SQLite | Local data persistence |
+| CMake | Build configuration |
 
 ## 🏗️ Application Architecture
 
